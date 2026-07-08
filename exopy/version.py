@@ -12,7 +12,7 @@ from collections import namedtuple
 #: A namedtuple of the version info for the current release.
 _version_info = namedtuple("_version_info", "major minor micro status")
 
-parts = "0.1.dev996+g241490f85.d20260112".split(".", 3)
+parts = "0.2.0.dev88+g66c23bd5a.d20260409".split(".", 3)
 version_info = _version_info(
     int(parts[0]),
     int(parts[1]),
@@ -23,4 +23,4 @@ version_info = _version_info(
 # Remove everything but the 'version_info' from this module.
 del namedtuple, _version_info, parts
 
-__version__ = "0.1.dev996+g241490f85.d20260112"
+__version__ = "0.2.0.dev88+g66c23bd5a.d20260409"
